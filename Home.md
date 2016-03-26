@@ -7,3 +7,6 @@ Here's a list of examples to get how it works:
 * [Internationalization](Internationalization)
 * [For Developers](For-Developers)
 * [For Web-Designers](for-Web-Designers)
+
+## How to use
+Here's a list of examples to get how to use the library:
