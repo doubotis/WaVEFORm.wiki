@@ -60,4 +60,4 @@ public class WelcomePage extends BasePage
 ```
 This page extends `BasePage` and implements `getTitle()`. Because this is a subclass of `BasePage` and we use `super.build(tpl);`, the `${title}` will be set automatically.
 
-When we set the JSP to display (by calling `tpl.display(String)`, make sure to store your JSP within the `/WEB-INF/` directory. This way, users will not be able to access to your pagelets from the exterior.
+When we set the JSP to display (by calling `tpl.display(String)`, make sure to store your JSP within the `/WEB-INF/` directory. This way, users will not be able to access directly to your pagelets from outside.
