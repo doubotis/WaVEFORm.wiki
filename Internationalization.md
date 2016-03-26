@@ -37,10 +37,9 @@ So, you know what to do on the controller side. Let's see the View side.
 
 First thing to do is to add a taglib tag on top of your JSP:
 ```
-<%@ taglib prefix="t" uri="taglib" %>
+<%@ taglib prefix="t" uri="mvc-translation" %>
 ```
-We set the uri as "taglib" because we use a TLD file defined in the library for this one.
-Now, we can use the tag.
+Now, we can use the translation tag:
 ```
 The translation is <t:translate id="ThePropertyId" />.
 ```
