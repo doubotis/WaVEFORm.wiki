@@ -15,12 +15,12 @@ public class WelcomePage extends Controller
 ```
 
 This example creates a `WelcomePage` controller that is mapped to `index.html`.
-Each time the `index.html` page is asked, the system will use this controller to serve the result.
+Each time the `index.html` page is requested, the system will use this controller to serve the result.
 Each controller subclass must implement the `build(Template)` method.
 
-### Step 4 : Manages the template
+# Manages the template
 The `Template` variable serves as a messenger between the controller and the view.
-For instance, to set the current view (JSP file) for the `WelcomePage` controller, just call `tpl.display(String jspPage)`.
+For instance, to set the current view (JSP file that will be used) for the `WelcomePage` controller, just call `tpl.display(String jspPage)` in the `build(Template)` implementation.
 If you want to add a variable to be available in the view (JSP file), just call `tpl.assign(String key, Object o)`.
 
 Here's a very basic example :
@@ -36,60 +36,9 @@ public void build(Template tpl)
 <!-- In my JSP file, i can wrap variables defined within the Template object. -->
 maVariable contient <strong>${myVariable}</strong>.
 ```
-Basically, the methods the Template class have are similar to Smarty (PHP Template Engine).
+Basically, the methods the Template class have are similar to Smarty (PHP Template Engine). More information [here](Template).
 
-### Step 5 : Make the view (JSP file)
-
-You can use all the mechanics that are available for use in JSP files. To access the "myVariable" variable in the view, here's an example :
-```
-<html>
-  <head><title>${myVariable}</title></head>
-</html>
-```
-Remember you can use JSTL or scriptlet as others ways. If you want to use scriptlets (even this is discouraged, because it is against the MVC mechanic), and access "myVariable", just use :
-```
-<%= request.getAttribute("myVariable") %>
-```
-
-this MVC system, each webpage is an unique controller.
-For instance if you want to manage the webpage index.html, you must create a new controller.
-```
-@CPath(path = "index.html")
-public class WelcomePage extends Controller
-{
-  @Override
-  public void build(Template tpl)
-  {
-      // What you want to do.
-  }
-}
-```
-
-This example creates a `WelcomePage` controller that is mapped to `index.html`.
-Each time the `index.html` page is asked, the system will use this controller to serve the result.
-Each controller subclass must implement the `build(Template)` method.
-
-### Step 4 : Manages the template
-The `Template` variable serves as a messenger between the controller and the view.
-For instance, to set the current view (JSP file) for the `WelcomePage` controller, just call `tpl.display(String jspPage)`.
-If you want to add a variable to be available in the view (JSP file), just call `tpl.assign(String key, Object o)`.
-
-Here's a very basic example :
-```
-@Override
-public void build(Template tpl)
-{
-    tpl.assign("myVariable", "Hello World!");
-    tpl.display("/WEB-INF/pagelets/index.jsp");
-}
-```
-```
-<!-- In my JSP file, i can wrap variables defined within the Template object. -->
-maVariable contient <strong>${myVariable}</strong>.
-```
-Basically, the methods the Template class have are similar to Smarty (PHP Template Engine).
-
-### Step 5 : Make the view (JSP file)
+## Make the view (JSP file)
 
 You can use all the mechanics that are available for use in JSP files. To access the "myVariable" variable in the view, here's an example :
 ```
