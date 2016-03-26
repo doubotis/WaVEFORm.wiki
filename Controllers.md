@@ -14,8 +14,11 @@ public class WelcomePage extends Controller
 }
 ```
 
-This example creates a `WelcomePage` controller that is mapped to `index.html`.
+This example creates a `WelcomePage` controller that is mapped to `index.html`, thanks to `CPath` annotation.
 Each time the `index.html` page is requested, the system will use this controller to serve the result.
+
+#### Handling Error pages
+If you have to handle some error pages (like 404?), you can set a `CError` annotation.
 
 #### Constructor
 Your controller subclass have to get _ONLY_ the base constructor (without parameters). Prefer not defining any constructor, because in initialization, some methods are not initialized, like `getRequest()` and `getReponse()`.
@@ -25,10 +28,23 @@ From a controller, you can access the original `HttpServletRequest` (from the Se
 By the same way, to get the original `HttpServletResponse` (from the servlet) by calling `getResponse()`.
 Note these values are null during initialization.
 
-By this way, you can do everything like inside a `Servlet`.
+By this way, you can do everything like inside a `Servlet`, like sessions or be able to forward any response.
 
 #### Implementation
 Each controller subclass must implement the `build(Template)` method.
+You can, if needed, throw an exception between these following:
+* `BadRequestException`
+* `ForbiddenAccessException`
+* `InternalErrorException`
+* `NotImplementedException`
+* `ResourceNotFoundException`
+* `TeapotException`
+* `TooManyRequestException`
+* `UnauthorizedAccessException`
+* `UnavailableServiceException`
+* Any other subclass of `HTTPException`
+
+Each of these exceptions returns a HTTP Status Code Error, that could be managed by the `ServletController` to display an error page (if you set one).
 
 ## Manages the template
 The `Template` variable serves as a messenger between the controller and the view.
