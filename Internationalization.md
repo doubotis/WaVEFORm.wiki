@@ -1,6 +1,6 @@
-This library supports the internationalization system.
-For this, we use the default way Java handles internationaliation, that means Resource Bundles.
-If you discover how internationalization works in Java, [here's an explanation](https://docs.oracle.com/javase/7/docs/api/java/util/ResourceBundle.html).
+This library supports the internationalization.
+For this, we use the default way Java handles internationalization, that means Resource Bundles.
+If you want to discover how internationalization works in Java, [here's an explanation](https://docs.oracle.com/javase/7/docs/api/java/util/ResourceBundle.html).
 
 To allow internationalization to work, we need to tell which Resource Bundle to use to the `Template` instance, while overriding the `build(Template)` method.
 
