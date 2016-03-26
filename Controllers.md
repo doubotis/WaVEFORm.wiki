@@ -92,3 +92,18 @@ Remember you can use JSTL or scriptlet as others ways. If you want to use script
 ```
 <%= request.getAttribute("myVariable") %>
 ```
+
+To be able to use JSTL and the translation tag, be sure to set in top of your JSP file:
+```
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<%@ taglib prefix="t" uri="mvc-translation" %>
+```
+
+Of course you can also use any static or dynamic JSP includes:
+```
+<%@include file="/WEB-INF/includes/content_header.jsp" %>
+```
+```
+<jsp:include page="/WEB-INF/includes/content_navbar.jsp" />
+```
