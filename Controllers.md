@@ -16,6 +16,18 @@ public class WelcomePage extends Controller
 
 This example creates a `WelcomePage` controller that is mapped to `index.html`.
 Each time the `index.html` page is requested, the system will use this controller to serve the result.
+
+#### Constructor
+Your controller subclass have to get _ONLY_ the base constructor (without parameters). Prefer not defining any constructor, because in initialization, some methods are not initialized, like `getRequest()` and `getReponse()`.
+
+#### Methods
+From a controller, you can access the original `HttpServletRequest` (from the Servlet) by calling `getRequest()`.
+By the same way, to get the original `HttpServletResponse` (from the servlet) by calling `getResponse()`.
+Note these values are null during initialization.
+
+By this way, you can do everything like inside a `Servlet`.
+
+#### Implementation
 Each controller subclass must implement the `build(Template)` method.
 
 ## Manages the template
@@ -40,7 +52,7 @@ Basically, the methods the Template class have are similar to Smarty (PHP Templa
 
 ## Make the view (JSP file)
 
-You can use all the mechanics that are available for use in JSP files. To access the "myVariable" variable in the view, here's an example :
+You can use all the mechanics that are normally available in JSP files. To access the "myVariable" variable in the view, here's an example :
 ```
 <html>
   <head><title>${myVariable}</title></head>
