@@ -44,3 +44,4 @@ Now, we can use the tag.
 ```
 The translation is <t:translate id="ThePropertyId" />.
 ```
+Then Yay! Your web page will be translated when displayed to the user.
