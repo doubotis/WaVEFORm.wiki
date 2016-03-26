@@ -18,7 +18,7 @@ This example creates a `WelcomePage` controller that is mapped to `index.html`.
 Each time the `index.html` page is requested, the system will use this controller to serve the result.
 Each controller subclass must implement the `build(Template)` method.
 
-# Manages the template
+## Manages the template
 The `Template` variable serves as a messenger between the controller and the view.
 For instance, to set the current view (JSP file that will be used) for the `WelcomePage` controller, just call `tpl.display(String jspPage)` in the `build(Template)` implementation.
 If you want to add a variable to be available in the view (JSP file), just call `tpl.assign(String key, Object o)`.
