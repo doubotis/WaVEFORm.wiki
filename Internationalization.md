@@ -30,7 +30,7 @@ ResourceBundle rb1 = ResourceBundle.getBundle("mypackage.MyPropertyFile", new Lo
 ResourceBundle rb2 = ResourceBundle.getBundle("mypackage.MyPropertyFile", new Locale(lang));
 MultiResourceBundle mrb = new MultiResourceBundle(rb1,rb2);
 ```
-Beware that duplicates will be erased. In this example, if the same id exists in `rb1` and `rb2`, the last will be available (so the value of `rb2`).
+Beware that duplicates will be erased. In this example, if the same id exists in `rb1` and `rb2`, the first one will be selected when requested the id (so the value of `rb1`).
 So, you know what to do on the controller side. Let's see the View side.
 
 ## View Side (JSP)
