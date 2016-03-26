@@ -22,7 +22,7 @@ If you have to handle some error pages (like 404?), you can set a `CError` annot
 
 ```
 @CError(errorCode = "404")
-public class ErrorPägeextends Controller
+public class ErrorPäge extends Controller
 {
   @Override
   public void build(Template tpl)
@@ -40,7 +40,9 @@ From a controller, you can access the original `HttpServletRequest` (from the Se
 By the same way, to get the original `HttpServletResponse` (from the servlet) by calling `getResponse()`.
 Note these values are null during initialization.
 
-By this way, you can do everything like inside a `Servlet`, like sessions or be able to forward any response.
+By this way, you can do everything like inside a `Servlet`, like sessions or be able to forward any response, or send any headers you want.
+
+Also, you get a `getContext()` method that returns a `ServletControllerContext`, allowing to get the state of the `ServletController` behind.
 
 #### Implementation
 Each controller subclass must implement the `build(Template)` method.
