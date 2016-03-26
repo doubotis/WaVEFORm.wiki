@@ -33,8 +33,8 @@ public void build(Template tpl)
 }
 ```
 ```
-<!-- In my JSP file, i can wrap variables defined within the Template object. -->
-maVariable contient <strong>${myVariable}</strong>.
+<!-- In the JSP file, I can wrap variables defined within the Template object. -->
+myVariable contains <strong>${myVariable}</strong>.
 ```
 Basically, the methods the Template class have are similar to Smarty (PHP Template Engine). More information [here](Template).
 
