@@ -4,6 +4,6 @@ Welcome to the java-website-mvc Wiki!
 Here's a list of examples to get how it works:
 * Tutorial
 * Controllers
-* Internationalization
+* [Internationalization](Internationalization)
 * [For Developers](For-Developers)
 * [For Web-Designers](for-Web-Designers)
