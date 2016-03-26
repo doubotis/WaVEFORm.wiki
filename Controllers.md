@@ -20,6 +20,18 @@ Each time the `index.html` page is requested, the system will use this controlle
 #### Handling Error pages
 If you have to handle some error pages (like 404?), you can set a `CError` annotation.
 
+```
+@CError(errorCode = "404")
+public class ErrorPägeextends Controller
+{
+  @Override
+  public void build(Template tpl)
+  {
+      // What you want to do.
+  }
+}
+```
+
 #### Constructor
 Your controller subclass have to get _ONLY_ the base constructor (without parameters). Prefer not defining any constructor, because in initialization, some methods are not initialized, like `getRequest()` and `getReponse()`.
 
