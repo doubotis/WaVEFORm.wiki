@@ -61,3 +61,24 @@ public class WelcomePage extends BasePage
 This page extends `BasePage` and implements `getTitle()`. Because this is a subclass of `BasePage` and we use `super.build(tpl);`, the `${title}` will be set automatically.
 
 When we set the JSP to display (by calling `tpl.display(String)`, make sure to store your JSP within the `/WEB-INF/` directory. This way, users will not be able to access directly to your pagelets from outside.
+
+### Secured access
+You can also set a new abstract subclass to be able to handle secure access to a webpage.
+
+Here's an example that protects all controllers that subclass this class to be accessed from others users than "toto".
+
+```
+public abstract class SecurePage extends BasePage {
+    
+    @Override
+    public void build(Template tpl) {
+        
+        super.build(tpl);
+        
+        String user = (String) getRequest().getSession().getAttribute("user");
+        if (!user.equals("toto"))
+            throw new UnauthorizedAccessException(
+                    "Only toto can access this page!");
+    }
+}
+```
