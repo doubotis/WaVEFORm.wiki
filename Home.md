@@ -1,4 +1,4 @@
-Welcome to the java-website-mvc Wiki!
+Welcome to the WaVEFORm Wiki !
 
 ## How it works
 Here's a list of wiki articles to get how it works:
