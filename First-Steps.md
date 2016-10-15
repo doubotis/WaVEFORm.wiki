@@ -53,3 +53,7 @@ In your JSP file, just call the `${}` token :
   </body>
 </html>
 ```
+
+## Fourth step : Advanced usage
+Please see your Wiki documents for more advanced usages.
+* [Internationalization](Internationalization)
