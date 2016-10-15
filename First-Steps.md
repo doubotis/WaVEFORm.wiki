@@ -57,3 +57,5 @@ In your JSP file, just call the `${}` token :
 ## Fourth step : Advanced usage
 Please see your Wiki documents for more advanced usages.
 * [Internationalization](Internationalization)
+* [For Developers](For-Developers)
+* [For Web-Designers](for-Web-Designers)
