@@ -27,7 +27,7 @@ This way, you tell the system to link the "index.html" page to this class.
 In the `build` method, we tell the system to use the `welcome.jsp` file to render the result.
 This file is a standard JSP, where you can use JSP static or dynamic includes, JSTL, etc.
 
-## Third step : Link a variable into the welcome page
+## Third step : Link a variable between the page class and the JSP
 If you want to link a variable value and display it into the JSP file, let's make a small modification.
 
 ```
