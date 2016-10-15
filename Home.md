@@ -7,6 +7,7 @@ Here's a list of wiki articles to get how it works:
 
 ## How to use
 Here's a list of examples to get how to use the library:
+* [First Steps](First Steps)
 * [Controllers](Controllers)
 * [Internationalization](Internationalization)
 * [For Developers](For-Developers)
