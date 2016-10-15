@@ -43,7 +43,7 @@ public class WelcomePage extends Controller
 }
 ```
 
-In your JSP file, just call the ${} token :
+In your JSP file, just call the `${}` token :
 
 ```
 <html>
